@@ -1,0 +1,139 @@
+.transition-log {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.log-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  color: #999;
+  text-align: center;
+}
+
+.log-empty p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.log-empty .hint {
+  font-size: 13px;
+  color: #aaa;
+  margin-top: 8px;
+}
+
+.log-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.log-count {
+  font-size: 13px;
+  color: #666;
+}
+
+.log-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.log-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+  border-left: 3px solid #dee2e6;
+  transition: all 0.2s ease;
+}
+
+.log-item:hover {
+  background-color: #f0f1f3;
+}
+
+.log-item.latest {
+  background-color: #eff6ff;
+  border-left-color: #3b82f6;
+}
+
+.log-item.latest:hover {
+  background-color: #dbeafe;
+}
+
+.log-timestamp {
+  font-size: 12px;
+  color: #888;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  white-space: nowrap;
+}
+
+.log-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.state-transition-path {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.state-transition-path .state-badge {
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 4px;
+}
+
+.state-transition-path .from-state {
+  background-color: #e5e7eb;
+  color: #374151;
+}
+
+.state-transition-path .to-state {
+  background-color: #3b82f6;
+  color: #fff;
+}
+
+.state-transition-path .transition-arrow {
+  font-size: 14px;
+  color: #999;
+}
+
+.transition-details {
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: #666;
+}
+
+.transition-details .detail-item {
+  display: inline-block;
+}
+
+.transition-details strong {
+  color: #333;
+  font-weight: 500;
+}
+
+.latest-badge {
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  background-color: #10b981;
+  color: #fff;
+  border-radius: 4px;
+  text-transform: uppercase;
+}

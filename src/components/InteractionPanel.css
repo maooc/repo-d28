@@ -1,0 +1,72 @@
+.interaction-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.current-state-display {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+}
+
+.current-state-display span {
+  font-size: 14px;
+  color: #666;
+}
+
+.state-badge {
+  padding: 4px 12px;
+  background-color: #3b82f6;
+  color: #fff;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.interaction-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+}
+
+.interaction-btn {
+  padding: 12px 16px;
+  background-color: #f0f0f0;
+  color: #333;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.interaction-btn:hover:not(.disabled) {
+  background-color: #e0e0e0;
+  border-color: #ccc;
+}
+
+.interaction-btn:active:not(.disabled) {
+  background-color: #d0d0d0;
+  transform: scale(0.98);
+}
+
+.interaction-btn.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.interaction-hint {
+  padding: 8px 16px;
+  background-color: #eff6ff;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.interaction-hint p {
+  margin: 0;
+  font-size: 13px;
+  color: #1d4ed8;
+}
